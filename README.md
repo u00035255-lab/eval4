@@ -7,7 +7,8 @@ Asegurarse de tener docker y docker compose para la ejecucion de contenedores
 
 ## Estructura del proyecto
 - backend : API REST en php
-docker-compose.yml : El archivo principal que lo controla todo
+- frontend : lo visual que solo ve el usuario final
+- docker-compose.yml : El archivo principal que lo controla todo
 
 ## Despliegue
 1. Clonar el repositorio
