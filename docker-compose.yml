@@ -26,6 +26,20 @@ services:
     networks:
       - app_network
 
+  frontend:
+    build: ./frontend
+    container_name: app_react_dev
+    restart: always
+    ports:
+      - "3001:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    networks:
+      - app_network
+
 volumes:
   db_data:
 
