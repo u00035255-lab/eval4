@@ -12,7 +12,7 @@ Asegurarse de tener docker y docker compose para la ejecucion de contenedores
 
 ## Despliegue
 1. Clonar el repositorio
-2. Levantar los contenedores: sudo docker compose up -d --build
+2. Levantar los contenedores: `sudo docker compose up -d --build`
 3. Verificar los contenedores activos: sudo docker compose ps
 
 ## Endpoints de la API (`http://localhost:8081/usuarios.php`)
