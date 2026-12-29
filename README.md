@@ -11,7 +11,7 @@ Asegurarse de tener docker y docker compose para la ejecucion de contenedores.
 - docker-compose.yml : El archivo principal que lo controla todo
 
 ## Despliegue
-1. Clonar el repositorio
+1. Clonar el repositorio: `git clone https://github.com/u00035255-lab/eval4.git`
 2. Levantar los contenedores: `sudo docker compose up -d --build`
 3. Verificar los contenedores activos: `sudo docker compose ps`
 
